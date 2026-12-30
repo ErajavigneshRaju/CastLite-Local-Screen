@@ -1,0 +1,6 @@
+{
+  "name": "My Cast Local",
+  "description": "Quick-scan local Wi-Fi and hotspot screen mirroring to nearby smart TVs with Access PIN security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

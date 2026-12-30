@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    CastLocal only connects to private local-network IPv4 addresses (enforced in NetworkUtils
+    and MjpegStreamClient) for phone-to-TV Wi-Fi/hotspot mirroring. It makes zero internet calls.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
